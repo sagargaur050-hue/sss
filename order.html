@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Pending</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Order Pending...</h1>
+    <p id="orderDetails"></p>
+    <div class="loader"></div>
+    <a href="payment.html" class="btn">Proceed to Pay</a>
+  </div>
+  <script>
+    document.getElementById("orderDetails").innerText =
+      "Service: " + localStorage.getItem("service") + " | Price: ₹" + localStorage.getItem("price");
+  </script>
+</body>
+</html>
